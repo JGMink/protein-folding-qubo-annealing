@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Protein Folding QUBO Annealing: a serial C++ simulated-annealing solver for lattice-protein QUBOs"
+type: software
+authors:
+  - family-names: Minkoff
+    given-names: Jonah
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+repository-code: "https://github.com/JGMink/protein-folding-qubo-annealing"
+keywords:
+  - protein folding
+  - lattice protein
+  - QUBO
+  - simulated annealing
+  - Miyazawa-Jernigan
+references:
+  - type: article
+    title: "Folding lattice proteins confined on minimal grids using a quantum-inspired encoding"
+    authors:
+      - family-names: Irbäck
+        given-names: Anders
+      - family-names: Knuthson
+        given-names: Lucas
+      - family-names: Mohanty
+        given-names: Sandipan
+    year: 2025
+    doi: 10.1103/8n7p-7lh2

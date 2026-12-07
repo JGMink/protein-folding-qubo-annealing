@@ -1,0 +1,7 @@
+/serial
+/qubo_anneal
+__pycache__/
+*.pyc
+
+# Disposable runs.
+/results/

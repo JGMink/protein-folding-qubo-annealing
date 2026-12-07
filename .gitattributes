@@ -1,0 +1,2 @@
+# Preserve checksum-sensitive benchmark inputs.
+*.qubo -text
