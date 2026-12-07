@@ -6,7 +6,15 @@ authors:
   - family-names: Minkoff
     given-names: Jonah
 version: 1.0.0
+doi: 10.5281/zenodo.24947956
 date-released: 2026-12-07
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24947956
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24947955
+    description: "All versions (concept DOI)"
 license: MIT
 repository-code: "https://github.com/JGMink/protein-folding-qubo-annealing"
 keywords:

@@ -1,5 +1,7 @@
 # Protein Folding QUBO Annealing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947956.svg)](https://doi.org/10.5281/zenodo.24947956)
+
 A serial C++17 simulated-annealing solver for lattice-protein folding written as a QUBO
 (quadratic unconstrained binary optimization) problem. It implements the lattice encoding and
 MJ-48 benchmark protocol of Irbäck, Knuthson & Mohanty (2025), see [references](docs/references.md).
@@ -37,6 +39,13 @@ format, schedules, and benchmark details.
 If you use this software, please cite it using the metadata in [CITATION.cff](CITATION.cff)
 (GitHub's "Cite this repository" button), and cite the source model paper listed in
 [docs/references.md](docs/references.md).
+
+> Minkoff, J. (2026). *Protein Folding QUBO Annealing: a serial C++ simulated-annealing solver
+> for lattice-protein QUBOs* (Version 1.0.0) [Computer software]. Zenodo.
+> https://doi.org/10.5281/zenodo.24947956
+
+The DOI above identifies version 1.0.0 exactly; [10.5281/zenodo.24947955](https://doi.org/10.5281/zenodo.24947955)
+always resolves to the latest version.
 
 ## License
 
